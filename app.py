@@ -10,7 +10,7 @@ def load():
 
 bundle = load()
 st.title('Crop Recommender')
-st.caption('Data synthetic hai aur ranges sirf padhai ke liye. Ye kheti ki salah nahi hai.')
+st.caption('Find a suitable crop from your soil nutrients, temperature, rainfall and pH. Educational project using synthetic data.')
 
 inputs = [('nitrogen', 'Nitrogen (kg/ha)', 20.0, 140.0, 80.0),
           ('phosphorus', 'Phosphorus (kg/ha)', 20.0, 140.0, 50.0),
