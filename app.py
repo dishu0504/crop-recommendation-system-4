@@ -1,7 +1,7 @@
 import streamlit as st
 import backend
 
-# ---------------- PAGE CONFIG ----------------
+
 
 st.set_page_config(
     page_title="Crop Recommendation System",
@@ -9,7 +9,7 @@ st.set_page_config(
     layout="wide"
 )
 
-# ---------------- CUSTOM DESIGN ----------------
+
 
 st.markdown("""
 <style>
@@ -95,7 +95,7 @@ hr {
 """, unsafe_allow_html=True)
 
 
-# ---------------- LOAD BACKEND ----------------
+
 
 @st.cache_resource
 def load():
@@ -104,7 +104,7 @@ def load():
 bundle = load()
 
 
-# ---------------- HEADER ----------------
+
 
 st.markdown("""
 <div class="header">
@@ -119,7 +119,7 @@ Find the most suitable crop using soil and climate conditions.
 """, unsafe_allow_html=True)
 
 
-# ---------------- SOIL NUTRIENTS ----------------
+
 
 st.markdown(
     '<div class="section-title">🌿 Soil Nutrients</div>',
@@ -159,7 +159,7 @@ with c3:
 st.divider()
 
 
-# ---------------- CLIMATE CONDITIONS ----------------
+
 
 st.markdown(
     '<div class="section-title">🌤️ Climate & Soil Conditions</div>',
@@ -199,7 +199,7 @@ with c6:
 st.divider()
 
 
-# ---------------- RECOMMENDATION ----------------
+
 
 st.markdown(
     '<div class="section-title">🌱 Crop Prediction</div>',
@@ -250,7 +250,7 @@ if st.button("🌱 Recommend Crop", use_container_width=True):
         st.error(f"Prediction Error: {e}")
 
 
-# ---------------- MODEL METRICS ----------------
+
 
 with st.expander("📊 Model Metrics"):
 
@@ -276,7 +276,7 @@ with st.expander("📊 Model Metrics"):
         st.write(info["recall"])
 
 
-# ---------------- FOOTER ----------------
+
 
 st.divider()
 
